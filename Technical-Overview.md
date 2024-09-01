@@ -1,6 +1,6 @@
 PHP
 
-- will use 8.1 due to bitnami/moodle is on 8.1
+- will use 8.1 due to bitnami/moodle is on 8.1, moodle/docker is also on 8.1
 - with composer 
 - moodle 4.4 supports these
 
