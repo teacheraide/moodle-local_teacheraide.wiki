@@ -6,8 +6,8 @@ PHP
 
 PostgreSQL
 
-- latest stable 16
-- moodle 4.4 supports it
+- latest stable 13
+- moodle 4.4 should support up to latest
 - PostgreSQL is much more powerful than MYSQL these days
 
 Moodle
