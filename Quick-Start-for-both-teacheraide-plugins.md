@@ -1,4 +1,4 @@
-# Quick Start with development
+# Quick Start
 
 ## Prerequisite
 
@@ -65,13 +65,6 @@ git clone git@github.com:teacheraide/moodle-local_teacheraide.git "$MOODLE_DOCKE
 git clone git@github.com:teacheraide/moodle-tiny_teacheraide.git "$MOODLE_DOCKER_WWWROOT/lib/editor/tiny/plugins/teacheraide"
 
 bin/moodle-docker-compose exec webserver php admin/cli/upgrade.php
-
-cd $MOODLE_DOCKER_WWWROOT/local/teacheraide/vue
-npm i
-npm run build
-cd $MOODLE_DOCKER_WWWROOT/local/teacheraide
-npm i
-npm run build
 
 ```
 
