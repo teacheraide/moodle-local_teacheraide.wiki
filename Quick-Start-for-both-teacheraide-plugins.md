@@ -55,7 +55,7 @@ bin/moodle-docker-compose up -d
 
 ```
 
-## Clone TeacherAIde plugin
+## Clone TeacherAIde plugins
 
 ```bash
 # Stay inside path/to/moodle-docker/
